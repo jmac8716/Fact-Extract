@@ -75,28 +75,181 @@ def extract_pro_intel(article_text, category):
     except: return "Analysis Error"
 
 def get_content_with_browser(url):
+    """Returns (raw_html, extracted_text, dom_title) for a URL."""
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch(headless=True)
             page = browser.new_page()
             page.goto(url, wait_until="domcontentloaded", timeout=45000)
-            text = trafilatura.extract(page.content())
+            dom_title = page.evaluate("""() => {
+                const pick = (sel, attr='content') => {
+                    const el = document.querySelector(sel);
+                    if (!el) return '';
+                    return (attr ? el.getAttribute(attr) : el.textContent || '').trim();
+                };
+                try {
+                    const scripts = document.querySelectorAll('script[type="application/ld+json"]');
+                    for (const s of scripts) {
+                        const raw = s.textContent || '';
+                        const data = JSON.parse(raw);
+                        const stack = Array.isArray(data) ? [...data] : [data];
+                        while (stack.length) {
+                            const node = stack.shift();
+                            if (!node || typeof node !== 'object') continue;
+                            if (typeof node.headline === 'string' && node.headline.trim().length > 10) {
+                                return node.headline.trim();
+                            }
+                            if (Array.isArray(node['@graph'])) stack.push(...node['@graph']);
+                        }
+                    }
+                } catch (_) {}
+                return pick('meta[property="og:title"]')
+                    || pick('meta[name="twitter:title"]')
+                    || pick('article h1', null)
+                    || pick('main h1', null)
+                    || pick('h1', null)
+                    || (document.title || '').trim();
+            }""")
+            raw_html = page.content()
+            text = trafilatura.extract(raw_html)
             browser.close()
-            return text
-    except: return None
+            return raw_html, text, (dom_title or "").strip()
+    except Exception:
+        return None, None, ""
 
-def get_safe_title(metadata, url):
-    title = getattr(metadata, 'title', None)
-    is_gibberish = title and (re.search(r'[A-Za-z0-9]{10,}', title) and " " not in title)
-    
-    if not title or len(title) < 10 or is_gibberish:
-        parts = url.split('/')
-        slug = max(parts, key=lambda x: x.count('-'))
-        clean_slug = re.sub(r'\d{5,}', '', slug)
-        title = clean_slug.replace(".html", "").replace("-", " ").strip().title()
+PUBLISHER_SUFFIX_RE = re.compile(
+    r'\s+(?:\||—|–|-|:)\s+(?:BBC News|BBC|CBS News|NPR|The New York Times|NYTimes|'
+    r'Politico|TechCrunch|Engadget|Ars Technica|The Next Web|Slashdot|MarketWatch|'
+    r'Investing\.com|CNBC|Yahoo Finance|Yahoo Sports|ESPN|CBS Sports|Variety|TMZ|'
+    r'Screen ?Rant|Deadline|BuzzFeed|The Hollywood Reporter|Hollywood Reporter|'
+    r'GameSpot|IGN|PC Gamer|Polygon|Game Informer)\s*$',
+    re.IGNORECASE,
+)
 
-    title = re.sub(r'\s+', ' ', title)
-    return title.strip()
+COMMON_CONNECTOR_WORDS = {
+    "a", "an", "the", "of", "to", "in", "on", "at", "for", "with", "from", "by",
+    "as", "is", "are", "was", "were", "be", "has", "have", "had", "after", "before",
+    "over", "under", "about", "into", "that", "this", "its", "their", "his", "her",
+    "not", "no", "but", "and", "or", "if", "will", "may", "can", "could", "would",
+    "how", "why", "what", "when", "who",
+}
+
+SITE_ONLY_TITLES = {
+    "bbc", "bbc news", "cbs news", "npr", "politico", "techcrunch", "engadget",
+    "variety", "tmz", "screenrant", "screen rant", "deadline", "espn", "ign",
+    "gamespot", "pc gamer", "polygon", "home", "news", "latest news", "breaking news",
+}
+
+def clean_publisher_suffix(title):
+    if not title:
+        return ""
+    cleaned = re.sub(r'\s+', ' ', title).strip()
+    cleaned = PUBLISHER_SUFFIX_RE.sub('', cleaned).strip()
+    cleaned = cleaned.strip('"\'“” ')
+    return cleaned
+
+def is_bad_or_seo_title(title, url=""):
+    if not title:
+        return True
+    cleaned = clean_publisher_suffix(title)
+    lower = cleaned.lower()
+    if len(cleaned) < 12 or lower in SITE_ONLY_TITLES:
+        return True
+    if lower.startswith(("http://", "https://", "http:", "https:")):
+        return True
+    if "?" in cleaned or "=" in cleaned or "&" in cleaned:
+        return True
+    if re.search(r'[A-Za-z0-9]{18,}', cleaned) and " " not in cleaned:
+        return True
+    words = [re.sub(r'[^a-z0-9]', '', w.lower()) for w in cleaned.split()]
+    words = [w for w in words if w]
+    if len(words) < 3:
+        return True
+
+    # Detect URL-slug style SEO keyword dumps (matching path tokens, no sentence glue).
+    slug_tokens = set()
+    if url:
+        path = re.sub(r'\?.*$', '', re.sub(r'^https?://[^/]+', '', url))
+        for seg in path.split('/'):
+            seg = seg.replace('.html', '')
+            if '-' in seg:
+                for tok in re.split(r'[-_]+', seg):
+                    if tok and not tok.isdigit() and len(tok) > 1:
+                        slug_tokens.add(tok.lower())
+    connector_count = sum(1 for w in words if w in COMMON_CONNECTOR_WORDS)
+    title_case_ratio = sum(1 for w in cleaned.split() if w[:1].isupper()) / max(len(cleaned.split()), 1)
+    if slug_tokens:
+        overlap = sum(1 for w in words if w in slug_tokens) / max(len(words), 1)
+        if overlap >= 0.85 and connector_count == 0 and len(words) >= 5:
+            return True
+    if len(words) >= 7 and connector_count == 0 and title_case_ratio >= 0.85:
+        return True
+    return False
+
+def generate_clean_headline(article_text, report, category):
+    url = "http://127.0.0.1:11434/api/generate"
+    context = (report or article_text or "")[:1800]
+    prompt = (
+        f"Category: {category}. Write ONE normal, objective, AP-style news headline "
+        "(6 to 14 words) summarizing this report. Do NOT include quotes, markdown, "
+        "publisher names, colons at the end, URLs, or SEO keyword lists. Output ONLY the headline.\n\n"
+        f"{context}"
+    )
+    payload = {"model": "llama3.1:70b-instruct-q8_0", "prompt": prompt, "stream": False}
+    try:
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode('utf-8'),
+            headers={'Content-Type': 'application/json'},
+        )
+        with urllib.request.urlopen(req, timeout=180) as res:
+            raw = json.loads(res.read().decode('utf-8')).get('response', '')
+            line = next((ln.strip() for ln in raw.splitlines() if ln.strip()), "")
+            line = re.sub(r'^[*#"\'`\s]+|[*#"\'`\s]+$', '', line)
+            line = clean_publisher_suffix(line)
+            if 12 <= len(line) <= 130 and not line.lower().startswith(("http", "here is", "headline:")):
+                return line
+    except Exception:
+        pass
+    return ""
+
+def derive_headline_from_report(report):
+    if not report:
+        return ""
+    cleaned = re.sub(r'(?im)^here is .*?:\s*', '', report.strip())
+    cleaned = re.sub(r'(?im)^\*{0,2}summary(?:\s*\([^)]*\))?\*{0,2}\s*:?\s*', '', cleaned.strip())
+    cleaned = re.sub(r'\*\*|\*|#+', '', cleaned).strip()
+    first_sentence = re.split(r'(?<=[.!?])\s+', cleaned, maxsplit=1)[0].strip()
+    first_sentence = first_sentence.rstrip('. ')
+    if len(first_sentence) > 95:
+        first_sentence = first_sentence[:95].rsplit(' ', 1)[0].rstrip(' ,;:')
+    return first_sentence
+
+def get_safe_title(metadata, url, dom_title="", rss_title="", report="", article_text="", category=""):
+    for candidate in (dom_title, getattr(metadata, 'title', None), rss_title):
+        cleaned = clean_publisher_suffix(candidate or "")
+        if cleaned and not is_bad_or_seo_title(cleaned, url):
+            return cleaned
+
+    generated = generate_clean_headline(article_text, report, category)
+    if generated and not is_bad_or_seo_title(generated, url):
+        return generated
+
+    derived = derive_headline_from_report(report)
+    if len(derived) >= 12:
+        return derived
+
+    return f"{category.title()} Update" if category else "News Update"
+
+def clean_text_for_speech(text):
+    if not text:
+        return ""
+    cleaned = re.sub(r'https?://\S+', '', text)
+    cleaned = re.sub(r'(?im)^here is .*?:\s*', '', cleaned)
+    cleaned = re.sub(r'\*{1,3}|#{1,6}|`+', '', cleaned)
+    cleaned = re.sub(r'(?m)^\s*[-*•]\s+', '', cleaned)
+    cleaned = re.sub(r'\s+', ' ', cleaned)
+    return cleaned.strip()
 
 def extract_metadata_and_body_from_docx(file_path):
     """Extracts text from Word file, parsing out an optional URL (Line 1) and optional Category (Line 2)."""
@@ -145,28 +298,40 @@ for category, rss_list in NEWS_SOURCES.items():
     for rss_url in rss_list:
         print(f"   📥 Opening Feed: {rss_url}")
         
+        rss_titles = {}
         if "npr.org" in rss_url:
             feed = feedparser.parse(rss_url)
-            links = [entry.link for entry in feed.entries]
+            links = []
+            for entry in feed.entries:
+                links.append(entry.link)
+                rss_titles[entry.link] = getattr(entry, 'title', '')
         else:
             links = find_feed_urls(rss_url)
+            try:
+                parsed_feed = feedparser.parse(rss_url)
+                for entry in parsed_feed.entries:
+                    if hasattr(entry, 'link') and hasattr(entry, 'title'):
+                        rss_titles[entry.link] = entry.title
+            except Exception:
+                pass
 
         if links:
             for link in links[:1]:
-                if link in seen_urls:
-                    continue 
+                if link in seen_urls or "bbc.co.uk/iplayer" in link.lower():
+                    continue
                 
-                article_title = link.split('/')[-1].split('?')[0].replace(".html", "").replace("-", " ").title()
                 print(f"      🕵️ Analyzing: {link[:60]}...")
                 
-                content_raw = get_content_with_browser(link)
+                raw_html, content_raw, dom_title = get_content_with_browser(link)
                 
-                if content_raw:
-                    metadata = trafilatura.extract_metadata(content_raw)
-                    article_title = get_safe_title(metadata, link)
+                if content_raw and raw_html:
+                    metadata = trafilatura.extract_metadata(raw_html)
+                    prelim_title = clean_publisher_suffix(
+                        dom_title or getattr(metadata, 'title', None) or rss_titles.get(link, '')
+                    )
                     
                     if len(content_raw.strip()) < 100:
-                        print(f"   ❌ Skipping: No readable content found for {article_title}")
+                        print(f"   ❌ Skipping: No readable content found for {prelim_title or link}")
                         continue
 
                     if metadata and metadata.date:
@@ -190,8 +355,18 @@ for category, rss_list in NEWS_SOURCES.items():
                     time.sleep(5)
                     
                     if not report or "Analysis Error" in report or len(report.strip()) < 50:
-                        print(f"   ❌ Skipping: AI failed to generate a report for {article_title}")
+                        print(f"   ❌ Skipping: AI failed to generate a report for {prelim_title or link}")
                         continue
+
+                    article_title = get_safe_title(
+                        metadata=metadata,
+                        url=link,
+                        dom_title=dom_title,
+                        rss_title=rss_titles.get(link, ''),
+                        report=report,
+                        article_text=content_raw,
+                        category=category,
+                    )
 
                     all_results.append({
                         "title": article_title,
@@ -312,26 +487,36 @@ if len(all_results) > 0:
     audio_script = "Here are your updates on current events from Fact Extract. "
     for entry in all_results:
         category = entry.get('category', 'General').upper()
-        title = entry.get('title', 'Untitled Report')
-        facts = entry.get('report', entry.get('facts', 'No content summary available.'))
+        title = clean_text_for_speech(entry.get('title', 'Untitled Report'))
+        facts = clean_text_for_speech(entry.get('report', entry.get('facts', 'No content summary available.')))
         
         audio_script += f" New Update in Category: {category}. Headline: {title}. Details: {facts}. "
     
+    audio_tmp_filepath = None
     try:
         import asyncio
         import edge_tts
         
         audio_filename = f"{timestamp}.mp3"
         audio_filepath = os.path.join(ARCHIVE_FOLDER, audio_filename)
+        audio_tmp_filepath = os.path.join(ARCHIVE_FOLDER, f"{timestamp}.tmp.mp3")
         
         async def voice_compile():
             communicate = edge_tts.Communicate(audio_script, "en-US-EmmaNeural")
-            await communicate.save(audio_filepath)
+            await communicate.save(audio_tmp_filepath)
             
         asyncio.run(voice_compile())
-        print(f"🔊 Neural audio file successfully compiled: {audio_filepath}")
+        if os.path.exists(audio_tmp_filepath) and os.path.getsize(audio_tmp_filepath) > 10_000:
+            os.replace(audio_tmp_filepath, audio_filepath)
+            print(f"🔊 Neural audio file successfully compiled: {audio_filepath} ({os.path.getsize(audio_filepath)} bytes)")
+        else:
+            if os.path.exists(audio_tmp_filepath):
+                os.remove(audio_tmp_filepath)
+            print("⚠️ Neural audio output was empty or too small; skipped saving broken MP3.")
         
     except Exception as e:
+        if audio_tmp_filepath and os.path.exists(audio_tmp_filepath):
+            os.remove(audio_tmp_filepath)
         print(f"⚠️ Neural audio generation failed: {e}")
     # ========================================================
 
