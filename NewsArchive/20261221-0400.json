@@ -1,0 +1,638 @@
+[
+    {
+        "title": "Frankie Valli, Four Seasons Singer, Dies at 92",
+        "category": "Headlines",
+        "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+        "report": "**Summary:**\nFrankie Valli, the lead singer of the Four Seasons, died on December 20, 2026, at the age of 92. Valli was known for his distinctive falsetto voice and was a key figure in the group's success, with hits like 'Sherry,' 'Big Girls Don't Cry,' and 'Walk Like a Man.' He also had a successful solo career and was the inspiration behind the musical 'Jersey Boys.' Valli's family announced his death in a statement, praising his 'voice unlike any other' and his 'extraordinary gift' to music. Bandmate Bob Gaudio remembered Valli as a 'partner, dear friend, and irreplaceable part of my life.'\n\n**Key Facts:**\n1. Frankie Valli died on December 20, 2026, at the age of 92.\n2. Valli was the lead singer of the Four Seasons.\n3. He was known for his distinctive falsetto voice.\n4. The Four Seasons had hits like 'Sherry,' 'Big Girls Don't Cry,' and 'Walk Like a Man.'\n5. Valli also had a successful solo career.\n6. He was the inspiration behind the musical 'Jersey Boys.'\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 95/100 | Integrity: 95/100\nAll corroborating sources confirm Frankie Valli's death at the age of 92, with sources 2-4 providing additional details on his life and career. Source 2 provides more information on Valli's early life and musical beginnings, while sources 3 and 4 offer additional quotes from Valli's family and bandmates.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "Frankie Valli: Four Seasons singer dies aged 92",
+                "publisher": "Bbc",
+                "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "The Sydney Morning Herald",
+                "publisher": "The Sydney Morning Herald",
+                "url": "https://www.smh.com.au/culture/music/four-seasons-lead-singer-frankie-valli-dies-aged-92-20261221-p61o1a.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "A voice unlike any other': Four Seasons lead singer Frankie Valli dies aged 92",
+                "publisher": "SBS",
+                "url": "https://www.sbs.com.au/news/article/frankie-valli-four-seasons-lead-singer-dies-aged-92/prwbombdy",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+                "publisher": "The Guardian",
+                "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 95,
+            "integrity_score": 95,
+            "sources_count": 4,
+            "corroboration_summary": "All corroborating sources confirm Frankie Valli's death at the age of 92, with sources 2-4 providing additional details on his life and career. Source 2 provides more information on Valli's early life and musical beginnings, while sources 3 and 4 offer additional quotes from Valli's family and bandmates.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Congress Approves College Sports Overhaul",
+        "category": "Headlines",
+        "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+        "report": "**Summary:**\nThe US Senate has approved a sweeping overhaul of college sports, establishing national rules governing athlete compensation and transfers. The Protect College Sports Act, passed with a 71-27 vote, aims to bring stability to college sports and rein in outside spending. The legislation is the culmination of a years-long bipartisan effort and has been backed by President Trump. It caps the number of international athletes on a team's official roster at 20% and limits contract buyouts for coaches. The bill now heads to President Trump's desk for signature.\n\n**Key Facts:**\n1. The US Senate has approved the Protect College Sports Act.\n2. The bill establishes national rules governing athlete compensation and transfers.\n3. The legislation aims to bring stability to college sports and rein in outside spending.\n4. The bill caps the number of international athletes on a team's official roster at 20%.\n5. The bill limits contract buyouts for coaches.\n6. President Trump has backed the effort and is expected to sign the bill into law.\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nMultiple sources confirm the passage of the Protect College Sports Act, including CBS News, Yahoo Sports, and the Arkansas Democrat-Gazette. Daily Jang also reports on the bill's passage and potential signing by President Trump at the Rose Bowl game.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "Congress approves sweeping overhaul of college sports, sending bill to Trump for signature",
+                "publisher": "Cbsnews",
+                "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Congress approves landmark college sports bill, sending it to Trump’s desk",
+                "publisher": "Yahoo Sports",
+                "url": "https://sports.yahoo.com/college-sports/articles/congress-approves-landmark-college-sports-161949671.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Congress approves Protect College Sports Act, sends it to Trump | Arkansas Democrat Gazette",
+                "publisher": "Arkansas Democrat-Gazette",
+                "url": "https://www.arkansasonline.com/news/2026/dec/20/congress-approves-protect-college-sports-act/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Trump set to sign landmark college sports bill at Rose Bowl game",
+                "publisher": "Daily Jang",
+                "url": "https://jang.com.pk/en/77959-trump-set-to-sign-landmark-college-sports-bill-at-rose-bowl-game-news",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "Multiple sources confirm the passage of the Protect College Sports Act, including CBS News, Yahoo Sports, and the Arkansas Democrat-Gazette. Daily Jang also reports on the bill's passage and potential signing by President Trump at the Rose Bowl game.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Top AI Investor Downplays Cybersecurity Risks",
+        "category": "Tech",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "report": "**Summary:**\nAndreessen Horowitz's Martin Casado believes AI cybersecurity risks are low, citing the industry's preparedness and the potential for AI to be used for defense. However, other sources indicate growing concerns about AI-powered cyber threats, with Scotiabank warning of increased risks and cybersecurity stocks gaining attention. Billionaire investor Ole Andreas Halvorsen is also investing in AI-related stocks, including those with a focus on chip manufacturing and cybersecurity. Cybersecurity spending is expected to increase, with Scotiabank allocating up to C$900 million for cybersecurity and preparedness next year.\n\n**Key Facts:**\n1. Martin Casado believes AI cybersecurity risks are low\n2. Casado cites the industry's preparedness and the potential for AI to be used for defense\n3. Scotiabank warns of AI cybersecurity risks and expects to spend up to C$900 million on cybersecurity and preparedness next year\n4. Cybersecurity stocks are gaining attention as corporate espionage risks rise\n5. Billionaire investor Ole Andreas Halvorsen is investing in AI-related stocks, including those with a focus on chip manufacturing and cybersecurity\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Mostly True | Accuracy: 0/100 | Integrity: 0/100\nWhile Martin Casado downplays AI cybersecurity risks, other sources highlight growing concerns and increasing costs. Scotiabank warns of AI cybersecurity risks, and cybersecurity stocks are gaining attention as corporate espionage risks rise. Additionally, billionaire investor Ole Andreas Halvorsen is investing in AI-related stocks, including those with a focus on chip manufacturing and cybersecurity.\n\n**Contradictions / Discrepancies:**\n1. Casado's downplaying of AI cybersecurity risks contradicts the growing concerns and increasing costs highlighted by other sources",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "Top AI Investor Downplays Cybersecurity Risks",
+                "publisher": "Techcrunch",
+                "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta | The Motley Fool",
+                "publisher": "The Motley Fool",
+                "url": "https://www.fool.com/investing/2026/11/30/follow-the-smart-money-this-top-tech-billionaire-investor-just-bought-these-3-ai-stocks-after-dumping-microsoft-and-meta/",
+                "role": "Corroborating",
+                "stance": "Partially Agrees"
+            },
+            {
+                "title": "Cybersecurity Stocks Gaining Attention As Corporate Espionage Risks Rise",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-gaining-attention-corporate-191614633.html",
+                "role": "Corroborating",
+                "stance": "Partially Agrees"
+            },
+            {
+                "title": "Scotiabank warns of AI cybersecurity risks as costs increase | American Banker",
+                "publisher": "American Banker",
+                "url": "https://www.americanbanker.com/external-article/scotiabank-warns-of-ai-cybersecurity-risks-as-costs-increase",
+                "role": "Corroborating",
+                "stance": "Contradicts / Denies"
+            }
+        ],
+        "veracity": {
+            "verdict": "MOSTLY_TRUE",
+            "verdict_label": "Mostly True",
+            "accuracy_score": 0,
+            "integrity_score": 0,
+            "sources_count": 4,
+            "corroboration_summary": "While Martin Casado downplays AI cybersecurity risks, other sources highlight growing concerns and increasing costs. Scotiabank warns of AI cybersecurity risks, and cybersecurity stocks are gaining attention as corporate espionage risks rise. Additionally, billionaire investor Ole Andreas Halvorsen is investing in AI-related stocks, including those with a focus on chip manufacturing and cybersecurity.",
+            "contradictions": [
+                "Casado's downplaying of AI cybersecurity risks contradicts the growing concerns and increasing costs highlighted by other sources"
+            ]
+        }
+    },
+    {
+        "title": "Cord Clutter Management Tips",
+        "category": "Tech",
+        "url": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
+        "report": "**Summary:**\nCord clutter can be a problem in cars, but there are ways to manage it. Using a car charger with a built-in retractable cable, such as the Anker Nano 75W Car Charger, can help reduce clutter. Additionally, reusable cable ties like the Nettbe reusable cable ties can be used to organize cords. These products can help keep the car's cabin organized and reduce the risk of accidents caused by loose cables.\n\n**Key Facts:**\n1. Cord clutter can be a problem in cars\n2. Using a car charger with a built-in retractable cable can help reduce clutter\n3. Reusable cable ties can be used to organize cords\n4. The Anker Nano 75W Car Charger has a built-in retractable USB-C cable\n5. The Nettbe reusable cable ties are a cheap and effective way to manage cable clutter\n\n**Cross-Source Veracity & Integrity (3 Sources):**\nVeracity: Verified | Accuracy: 9/100 | Integrity: 9/100\nThe Engadget article provides tips for reducing cord clutter in cars, which is corroborated by BGR articles highlighting specific products that can help with cable management, such as the Anker Nano 75W Car Charger and Nettbe reusable cable ties.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "3 ways to reduce cord clutter in your car",
+                "publisher": "Engadget",
+                "url": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "This $30 Anker Accessory Can Fix Charging Cable Clutter In Your Car - BGR",
+                "publisher": "BGR",
+                "url": "https://www.bgr.com/2299330/anker-nano-75w-car-charger-fix-cable-clutter/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "8 Cheap Gadgets That Can Fix Cable Clutter - BGR",
+                "publisher": "BGR",
+                "url": "https://www.bgr.com/2096358/cheap-gadgets-fix-cable-clutter/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 9,
+            "integrity_score": 9,
+            "sources_count": 3,
+            "corroboration_summary": "The Engadget article provides tips for reducing cord clutter in cars, which is corroborated by BGR articles highlighting specific products that can help with cable management, such as the Anker Nano 75W Car Charger and Nettbe reusable cable ties.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "AI Boom Paradox May Be Breaking",
+        "category": "Business and Finance",
+        "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html?.tsrc=rss",
+        "report": "**Summary:**\nThe AI industry is experiencing a slowdown in the relationship between price cuts and usage growth, which may indicate a break in the Jevons paradox. According to Apollo's Torsten Sløk, a 1% price cut led to 5.5% more usage in the second quarter, but only 1.2% in the fourth quarter. Open-source models are fueling the price war, making it difficult for commercial providers to defend their pricing. The slowdown may pose risks to the data center buildout and AI stocks in 2027.\n\n**Key Facts:**\n1. The Jevons paradox states that making something cheaper or more efficient can lead to increased consumption.\n2. The AI industry has experienced a similar phenomenon, with price cuts leading to increased usage and revenue growth.\n3. However, Apollo's Torsten Sløk has identified a slowdown in this relationship, with a 1% price cut leading to only 1.2% more usage in the fourth quarter.\n4. Open-source models are fueling the price war and making it difficult for commercial providers to defend their pricing.\n5. The slowdown may pose risks to the data center buildout and AI stocks in 2027.\n\n**Cross-Source Veracity & Integrity (2 Sources):**\nVeracity: Verified | Accuracy: 9/100 | Integrity: 9/100\nThe Wealth Advisor corroborates the findings of Apollo's Torsten Sløk, confirming that the Jevons paradox may be breaking down in the AI industry. Both sources agree that the relationship between price cuts and usage growth is weakening, with a 1% price cut leading to only 1.2% more usage in the fourth quarter.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
+                "publisher": "Finance",
+                "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html?.tsrc=rss",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "A 160-Year-Old Economic Paradox Behind The AI Boom May Be Breaking Down",
+                "publisher": "thewealthadvisor",
+                "url": "https://www.thewealthadvisor.com/article/160-year-old-economic-paradox-behind-ai-boom-may-be-breaking-down",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 9,
+            "integrity_score": 9,
+            "sources_count": 2,
+            "corroboration_summary": "The Wealth Advisor corroborates the findings of Apollo's Torsten Sløk, confirming that the Jevons paradox may be breaking down in the AI industry. Both sources agree that the relationship between price cuts and usage growth is weakening, with a 1% price cut leading to only 1.2% more usage in the fourth quarter.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Miami, Texas, Iowa, BYU Advance to CFP Quarterfinals",
+        "category": "Sports",
+        "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
+        "report": "**Summary:**\nMiami, Texas, Iowa, and BYU advanced to the College Football Playoff quarterfinals after winning their respective first-round games. Miami defeated Texas Tech in double overtime, while Texas cruised past Boise State. Iowa edged Tennessee, and BYU beat Indiana. The quarterfinals will feature matchups between Georgia and BYU, Utah and Miami, Notre Dame and Iowa, and Wake Forest and Texas.\n\n**Key Facts:**\n1. Miami defeated Texas Tech in double overtime to advance to the quarterfinals.\n2. Texas cruised past Boise State 44-18 to advance to the quarterfinals.\n3. Iowa edged Tennessee 25-24 to advance to the quarterfinals.\n4. BYU beat Indiana 31-21 to advance to the quarterfinals.\n5. The quarterfinals will feature matchups between Georgia and BYU, Utah and Miami, Notre Dame and Iowa, and Wake Forest and Texas.\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nSources 2, 3, and 4 confirm the results of the first round of the College Football Playoff, with Miami, Texas, Iowa, and BYU advancing to the quarterfinals. Source 2 provides additional context and analysis, while Sources 3 and 4 provide summaries of the first round and previews of the upcoming quarterfinals.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "Miami, Texas, Iowa, BYU Advance to CFP Quarterfinals",
+                "publisher": "Espn",
+                "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Yahoo Sports",
+                "publisher": "Yahoo Sports",
+                "url": "https://sports.yahoo.com/general/videos/college-football-playoff-first-round-200000042.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Miami, Texas, Iowa, BYU advance to CFP quarterfinals after first-round victories | Arkansas Democrat Gazette",
+                "publisher": "Arkansas Democrat-Gazette",
+                "url": "https://www.arkansasonline.com/news/2026/dec/21/miami-texas-iowa-byu-advance-to-cfp-quarterfinals/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Miami, Texas, Iowa and BYU advance to CFP quarter-finals after first-round victories",
+                "publisher": "The Globe and Mail",
+                "url": "https://www.theglobeandmail.com/sports/football/article-miami-texas-iowa-and-byu-advance-to-cfp-quarter-finals-after-first/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "Sources 2, 3, and 4 confirm the results of the first round of the College Football Playoff, with Miami, Texas, Iowa, and BYU advancing to the quarterfinals. Source 2 provides additional context and analysis, while Sources 3 and 4 provide summaries of the first round and previews of the upcoming quarterfinals.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Panthers, Jaguars Clinch Division Titles",
+        "category": "Sports",
+        "url": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo",
+        "report": "**Summary:**\nThe Carolina Panthers and Jacksonville Jaguars have clinched their division titles with three games left in the regular season. The Panthers defeated the Cincinnati Bengals 45-20, while the Jaguars beat the Houston Texans 16-10. This marks the second consecutive division title for the Jaguars and the first back-to-back NFC South titles for the Panthers since 2013-15.\n\n**Key Facts:**\n1. Carolina Panthers clinched NFC South division title\n2. Jacksonville Jaguars clinched AFC South division title\n3. Panthers defeated Cincinnati Bengals 45-20\n4. Jaguars beat Houston Texans 16-10\n5. Chuba Hubbard rushed for 100 yards and 2 touchdowns for the Panthers\n6. Tetairoa McMillan had 171 receiving yards and 2 touchdowns for the Panthers\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nMultiple sources, including Sky Sports, Fulton Sun, and CBS Sports, confirm that the Carolina Panthers and Jacksonville Jaguars have clinched their division titles in the NFC South and AFC South respectively.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "NFL results: Carolina Panthers and Jacksonville Jaguars clinch division titles",
+                "publisher": "Bbc",
+                "url": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "NFL 2026 results and highlights: Carolina Panthers stun Cincinnati Bengals to win NFC South as Jacksonville Jaguars clinch AFC East division",
+                "publisher": "Sky Sports",
+                "url": "https://www.skysports.com/nfl/live-blog/13626227/nfl-2026-results-and-highlights-carolina-panthers-stun-cincinnati-bengals-to-win-nfc-south-as-jacksonville-jaguars-clinch-afc-east-division",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "NFL Capsules: Jaguars, Panthers wrap up division titles | Fulton Sun",
+                "publisher": "Fulton Sun",
+                "url": "https://www.fultonsun.com/news/2026/dec/21/nfl-capsules-jaguars-panthers-wrap-up-division-titles/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "NFL Week 15 winners and losers: Panthers, Jaguars clinch divisions while hot-seat coaches reach new lows",
+                "publisher": "CBS Sports",
+                "url": "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "Multiple sources, including Sky Sports, Fulton Sun, and CBS Sports, confirm that the Carolina Panthers and Jacksonville Jaguars have clinched their division titles in the NFC South and AFC South respectively.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "App State Favored Over Middle Tennessee in Myrtle Beach Bowl",
+        "category": "Sports",
+        "url": "https://www.cbssports.com/betting/news/appalachian-state-middle-tennessee-odds-prediction-time-2026-myrtle-beach-bowl-picks/",
+        "report": "**Summary:**\nThe 2026 Myrtle Beach Bowl features Appalachian State vs. Middle Tennessee on Monday, December 21, 2026, at 11 a.m. ET from Brooks Stadium in Conway, South Carolina. Appalachian State is a 7-point favorite, with the over/under set at 51.5 points. Both teams have key players missing, including Middle Tennessee's starting quarterback Roman Gagliano and Appalachian State's top wideout Sam Pickett III. The game will be broadcast on ESPN.\n\n**Key Facts:**\n1. Appalachian State vs. Middle Tennessee in the 2026 Myrtle Beach Bowl\n2. Appalachian State favored by 7 points\n3. Over/under set at 51.5 points\n4. Kickoff on Monday, December 21, 2026, at 11 a.m. ET\n5. Brooks Stadium in Conway, South Carolina\n6. Middle Tennessee without starting quarterback Roman Gagliano\n7. Appalachian State without top wideout Sam Pickett III\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 1/100 | Integrity: 1/100\nAll four sources confirm the matchup between Appalachian State and Middle Tennessee in the 2026 Myrtle Beach Bowl, with Appalachian State favored by 7 points. The over/under is 51.5 points. Sources also confirm the kickoff time and location, as well as the absence of starting quarterback Roman Gagliano for Middle Tennessee and wide receiver Sam Pickett III for Appalachian State.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "Appalachian State vs. Middle Tennessee odds, prediction, time: 2026 Myrtle Beach Bowl picks from proven model",
+                "publisher": "Cbssports",
+                "url": "https://www.cbssports.com/betting/news/appalachian-state-middle-tennessee-odds-prediction-time-2026-myrtle-beach-bowl-picks/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Appalachian State vs. Middle Tennessee Myrtle Beach Bowl Prediction: Odds, Picks, Best Bets - December 21, 2026 - Bleacher Nation",
+                "publisher": "Bleacher Nation",
+                "url": "https://www.bleachernation.com/picks/2026/12/07/appalachian-state-vs-middle-tennessee-myrtle-beach-bowl-prediction-odds-picks-best-bets-december-21-2026/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Covers.com",
+                "publisher": "Covers.com",
+                "url": "https://www.covers.com/ncaaf/app-state-vs-middle-tennessee-prediction-picks-odds-dec-21-2026",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "App State vs Middle Tennessee Odds: 2026 Myrtle Beach Bowl Lines, Spread, Schedule",
+                "publisher": "Yahoo Sports",
+                "url": "https://sports.yahoo.com/betting/articles/app-state-vs-middle-tennessee-211727915.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 1,
+            "integrity_score": 1,
+            "sources_count": 4,
+            "corroboration_summary": "All four sources confirm the matchup between Appalachian State and Middle Tennessee in the 2026 Myrtle Beach Bowl, with Appalachian State favored by 7 points. The over/under is 51.5 points. Sources also confirm the kickoff time and location, as well as the absence of starting quarterback Roman Gagliano for Middle Tennessee and wide receiver Sam Pickett III for Appalachian State.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Week 15 NFL Recap: Multiple Upsets and Close Calls",
+        "category": "Sports",
+        "url": "https://sports.yahoo.com/article/fantasy-football-week-15-recap---we-win-you-win-044500809.html",
+        "report": "**Summary:**\nWeek 15 of the NFL season saw multiple upsets and close calls, including the Bengals' 27-10 loss to the Browns. The 49ers, Bears, Lions, and Packers were popular plays that won and covered. The Titans also beat the Commanders 27-20. Fantasy football teams were affected by these upsets.\n\n**Key Facts:**\n1. Bengals lost to Browns 27-10\n2. 49ers won and covered against Giants\n3. Bears, Lions, and Packers won and covered\n4. Titans beat Commanders 27-20\n\n**Cross-Source Veracity & Integrity (2 Sources):**\nVeracity: Mostly True | Accuracy: 80/100 | Integrity: 90/100\nSource 2 corroborates the occurrence of upsets in Week 15, but focuses on the impact on sports betting rather than fantasy football. Both sources agree on the Bengals' upset loss.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "Week 15 NFL Recap: Multiple Upsets and Close Calls",
+                "publisher": "Sports",
+                "url": "https://sports.yahoo.com/article/fantasy-football-week-15-recap---we-win-you-win-044500809.html",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "NFL, CFB Weekend Recap: Upsets Swing The Pendulum Back To The Books",
+                "publisher": "FOX Sports",
+                "url": "https://www.foxsports.com/stories/nfl/nfl-cfb-weekend-recap-upsets-swing-pendulum-back-books",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "MOSTLY_TRUE",
+            "verdict_label": "Mostly True",
+            "accuracy_score": 80,
+            "integrity_score": 90,
+            "sources_count": 2,
+            "corroboration_summary": "Source 2 corroborates the occurrence of upsets in Week 15, but focuses on the impact on sports betting rather than fantasy football. Both sources agree on the Bengals' upset loss.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Avengers: Doomsday Storms China Box Office",
+        "category": "Entertainment",
+        "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+        "report": "**Summary:**\nAvengers: Doomsday opened strongly in China, grossing $119.6 million over its first five days, with IMAX China reporting a record-breaking opening weekend of $29 million. The film's international box office grosses have also been impressive, with $101.3 million from 28 markets on its first day. The film's success has helped push China's year-to-date box office total past $5 billion, despite the market remaining down 33.9% compared to the same period in 2025.\n\n**Key Facts:**\n1. Avengers: Doomsday opened in China on December 16, 2026\n2. The film grossed $119.6 million over its first five days in China\n3. IMAX China reported a record-breaking opening weekend of $29 million\n4. The film's international box office grosses have reached $101.3 million from 28 markets\n5. China's year-to-date box office total has passed $5 billion\n6. The market remains down 33.9% compared to the same period in 2025\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 9/100 | Integrity: 9/100\nSources 2 and 3 confirm the strong opening of Avengers: Doomsday in China, with IMAX China reporting a record-breaking opening weekend and Variety noting the film's international box office grosses. Source 4's article is inaccessible, but the headline suggests a contradictory view on the film's performance in China.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "China Box Office: 'Avengers: Doomsday' Storms to $119 Million Debut",
+                "publisher": "Variety",
+                "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Avengers: Doomsday\" Delivers US$29 Million in IMAX China Over Five-Day Opening Weekend, Marking Biggest Debut Since 2019",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-delivers-us-29-012000077.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day",
+                "publisher": "Variety",
+                "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Sorry, you have been blocked",
+                "publisher": "FandomWire",
+                "url": "https://fandomwire.com/avengers-doomsday-fails-china-box-office-lowest-franchise-score/",
+                "role": "Corroborating",
+                "stance": "Inconclusive"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 9,
+            "integrity_score": 9,
+            "sources_count": 4,
+            "corroboration_summary": "Sources 2 and 3 confirm the strong opening of Avengers: Doomsday in China, with IMAX China reporting a record-breaking opening weekend and Variety noting the film's international box office grosses. Source 4's article is inaccessible, but the headline suggests a contradictory view on the film's performance in China.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "New Dark Souls Release Teased By Zelda Leaker",
+        "category": "Entertainment",
+        "url": "https://screenrant.com/dark-souls-switch-2-trilogy-leak/",
+        "report": "**Summary:**\nA leaker known for Zelda-related leaks has reported that Dark Souls, Dark Souls 2, and Dark Souls 3 may be released on the Nintendo Switch 2 after the launch of The Duskbloods. The leaker claims that the trilogy will launch digitally on the Nintendo eShop, followed by physical releases. However, this news has not been confirmed by Nintendo or FromSoftware.\n\n**Key Facts:**\n1. A leaker has reported a potential release of the Dark Souls trilogy on the Nintendo Switch 2.\n2. The leaker claims that the trilogy will launch digitally on the Nintendo eShop, followed by physical releases.\n3. The release is reportedly set to happen after the launch of The Duskbloods, which is scheduled for March 18, 2027.\n4. The news has not been confirmed by Nintendo or FromSoftware.\n5. The leaker is known for Zelda-related leaks, but has made some inaccurate reports in the past.\n\n**Cross-Source Veracity & Integrity (1 Source):**\nVeracity: Unverifiable | Accuracy: 0/100 | Integrity: 0/100\nThere are no corroborating sources to confirm or deny the leaker's report.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "New Dark Souls Release Teased By Legend Of Zelda Leaker",
+                "publisher": "Screenrant",
+                "url": "https://screenrant.com/dark-souls-switch-2-trilogy-leak/",
+                "role": "Primary",
+                "stance": "Primary"
+            }
+        ],
+        "veracity": {
+            "verdict": "UNVERIFIABLE",
+            "verdict_label": "Unverifiable",
+            "accuracy_score": 0,
+            "integrity_score": 0,
+            "sources_count": 1,
+            "corroboration_summary": "There are no corroborating sources to confirm or deny the leaker's report.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Tina Daheley Joins BBC Breakfast",
+        "category": "Entertainment",
+        "url": "https://deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558/",
+        "report": "**Summary:**\nTina Daheley has been appointed as the new presenter of BBC Breakfast, replacing Naga Munchetty, who left the show after 17 years. Daheley will join the show in January 2027 alongside Sally Nugent, Charlie Stayt, and Jon Kay. She has previously presented news bulletins on Radio 2's breakfast show and has been a relief presenter on BBC Breakfast since 2016. Daheley has also hosted Points of View and presented BBC News at Six and Ten. She has been with the BBC since 2007 and has reported on major live events, including election nights and the coronation of King Charles III.\n\n**Key Facts:**\n1. Tina Daheley joins BBC Breakfast as new presenter\n2. Replaces Naga Munchetty, who left after 17 years\n3. Starts in January 2027\n4. Has previous experience with BBC, including hosting Points of View and presenting news bulletins on Radio 2's breakfast show\n5. Has been a relief presenter on BBC Breakfast since 2016\n6. Has reported on major live events, including election nights and the coronation of King Charles III\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nAll additional sources confirm Tina Daheley's appointment as the new presenter of BBC Breakfast, replacing Naga Munchetty. Sources also corroborate Daheley's start date in January 2027 and her previous experience with the BBC, including hosting Points of View and presenting news bulletins on Radio 2's breakfast show. HELLO! adds that Daheley has been a relief presenter on BBC Breakfast since 2016.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "Tina Daheley to Join BBC Breakfast as New Presenter",
+                "publisher": "Deadline",
+                "url": "https://deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Tina Daheley to join BBC Breakfast after Naga Munchetty",
+                "publisher": "Your Local Guardian",
+                "url": "https://www.yourlocalguardian.co.uk/news/national/uk-today/26835069.tina-daheley-join-bbc-breakfast-naga-munchetty/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "BBC Breakfast confirms Naga Munchetty’s replacement as she bows out after 17 years",
+                "publisher": "HELLO!",
+                "url": "https://www.hellomagazine.com/film/942186/bbc-breakfast-announces-new-presenter-after-naga-munchetty-departure/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "BBC Breakfast unveil Naga Munchetty's replacement as Radio 2 favourite",
+                "publisher": "The Mirror",
+                "url": "https://www.mirror.co.uk/tv/tv-news/bbc-breakfast-unveil-naga-munchettys-37999119",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "All additional sources confirm Tina Daheley's appointment as the new presenter of BBC Breakfast, replacing Naga Munchetty. Sources also corroborate Daheley's start date in January 2027 and her previous experience with the BBC, including hosting Points of View and presenting news bulletins on Radio 2's breakfast show. HELLO! adds that Daheley has been a relief presenter on BBC Breakfast since 2016.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Avengers: Doomsday Features Several Character Deaths",
+        "category": "Entertainment",
+        "url": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/",
+        "report": "**Summary:**\nAvengers: Doomsday is a Marvel Cinematic Universe crossover event that features multiple major character deaths. The film sees Doctor Doom collapse the multiverse and create a singular planet that he rules as God Emperor Doom. Thor, Loki, Tobey Maguire's Spider-Man, and Ant-Man are among the characters who die in the film. However, the fate of some characters may be left uncertain or open to interpretation, leaving room for potential returns in future films.\n\n**Key Facts:**\n1. Avengers: Doomsday features multiple major character deaths\n2. Thor, Loki, Tobey Maguire's Spider-Man, and Ant-Man are among the characters who die\n3. Doctor Doom collapses the multiverse and creates a singular planet\n4. The film sets the stage for Avengers: Secret Wars\n5. Some characters' fates may be left uncertain or open to interpretation\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 95/100 | Integrity: 90/100\nMultiple sources confirm that Avengers: Doomsday features several major character deaths, including Thor, Loki, Tobey Maguire's Spider-Man, and Ant-Man. However, some sources note that the fate of certain characters may be left uncertain or open to interpretation.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "Avengers: Doomsday Features Several Character Deaths",
+                "publisher": "Hollywoodreporter",
+                "url": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Epicstream",
+                "publisher": "Epicstream",
+                "url": "https://epicstream.com/article/who-dies-in-avengers-doomsday-every-major-character-death-explained",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Avengers: Doomsday spoilers: Every character who dies, survives, returns in Secret Wars, or has an uncertain fate",
+                "publisher": "PRIMETIMER",
+                "url": "https://www.primetimer.com/features/avengers-doomsday-spoilers-every-character-who-dies-survives-returns-in-secret-wars-or-has-an-uncertain-fate",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Yahoo",
+                "publisher": "Yahoo",
+                "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-one-best-deaths-181017842.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 95,
+            "integrity_score": 90,
+            "sources_count": 4,
+            "corroboration_summary": "Multiple sources confirm that Avengers: Doomsday features several major character deaths, including Thor, Loki, Tobey Maguire's Spider-Man, and Ant-Man. However, some sources note that the fate of certain characters may be left uncertain or open to interpretation.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "007 First Light Sequel Announced",
+        "category": "Gaming",
+        "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+        "report": "**Summary:**\nIO Interactive and Amazon MGM Studios have announced a sequel to the hit 2026 James Bond video game, 007 First Light. The game will continue the story of a young James Bond, separate from Robert Pattinson's forthcoming film. Patrick Gibson will reprise his role as Bond in the sequel. The game has surpassed 5 million copies sold since its launch in May. IO Interactive CEO Hakan Abrak praised Patrick Gibson's performance as Bond, saying 'It's a lot of hard work finding your Bond. I think we found an amazing one.'\n\n**Key Facts:**\n1. IO Interactive and Amazon MGM Studios are developing a 007 First Light sequel\n2. The sequel will continue the story of a young James Bond\n3. The game will be separate from Robert Pattinson's forthcoming James Bond film\n4. Patrick Gibson will reprise his role as Bond in the sequel\n5. The game has surpassed 5 million copies sold since its launch in May\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nAll sources confirm the announcement of a 007 First Light sequel, developed by IO Interactive and Amazon MGM Studios. The sequel will continue the story of a young James Bond, separate from Robert Pattinson's forthcoming film. Sources also confirm that Patrick Gibson will reprise his role as Bond in the sequel.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "A First Light sequel is in the works, and IO Interactive is making it",
+                "publisher": "Pcgamer",
+                "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "007 FIRST LIGHT Sequel Announced and It Won’t Be Tied to Robert Pattinson’s James Bond Movie — GeekTyrant",
+                "publisher": "GeekTyrant",
+                "url": "https://geektyrant.com/news/007-first-light-sequel-announced-and-it-wont-be-tied-to-robert-pattinsons-james-bond-movie",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Why the 007 First Light Sequel Will Tell a Different James Bond Story From Robert Pattinson's Film",
+                "publisher": "inkl",
+                "url": "https://www.inkl.com/news/why-the-007-first-light-sequel-will-tell-a-different-james-bond-story-from-robert-pattinsons-film",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "007 First Light sequel officially confirmed as IO boss praises James Bond actor",
+                "publisher": "Radio Times",
+                "url": "https://www.radiotimes.com/technology/gaming/007-first-light-sequel-confirmed-newsupdate/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "All sources confirm the announcement of a 007 First Light sequel, developed by IO Interactive and Amazon MGM Studios. The sequel will continue the story of a young James Bond, separate from Robert Pattinson's forthcoming film. Sources also confirm that Patrick Gibson will reprise his role as Bond in the sequel.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Calvin and Hobbes Winter Comics",
+        "category": "Gaming",
+        "url": "https://www.polygon.com/10-funniest-calvin-and-hobbes-snowball-fights/",
+        "report": "**Summary:**\nCalvin and Hobbes is a beloved comic strip that showcases the imaginative adventures of a six-year-old boy and his stuffed tiger. The winter-themed strips are particularly notable for their creative and humorous portrayal of snowball fights, sledding, and other winter activities. The strip's ability to balance humor and philosophical commentary has made it a timeless classic. Calvin's grand ambitions often get the best of him, and reality frequently ruins his plans, leading to humorous and relatable moments. The final comic strip, featuring Calvin and Hobbes sledding into the distance, is a beautiful and poetic ending to the series.\n\n**Key Facts:**\n1. Calvin and Hobbes is a comic strip created by Bill Watterson that ran from 1985 to 1995.\n2. The strip features the adventures of a six-year-old boy and his stuffed tiger, Hobbes.\n3. The winter-themed strips are notable for their creative and humorous portrayal of snowball fights, sledding, and other winter activities.\n4. Calvin's grand ambitions often get the best of him, and reality frequently ruins his plans.\n5. The final comic strip, featuring Calvin and Hobbes sledding into the distance, is a beautiful and poetic ending to the series.\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nSources 2, 3, and 4 corroborate the creative and imaginative nature of Calvin and Hobbes comics, particularly in their winter-themed strips. Source 2 highlights the strip's ability to balance humor and philosophical commentary, while Source 3 showcases the duo's sledding adventures. Source 4 features a classic quote from the series that encapsulates reality's power to thwart plans.",
+        "time": "20261221-0400",
+        "sources": [
+            {
+                "title": "10 Funniest 'Calvin and Hobbes' Comics About Snowball Fights",
+                "publisher": "Polygon",
+                "url": "https://www.polygon.com/10-funniest-calvin-and-hobbes-snowball-fights/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "10 Greatest ‘Calvin and Hobbes’ Comic Strips of All Time, Ranked",
+                "publisher": "Collider",
+                "url": "https://collider.com/best-calvin-and-hobbes-comic-strips-all-time-ranked/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "5 'Calvin and Hobbes' Sledding Comics That Make the Final Strip Even Better",
+                "publisher": "Polygon",
+                "url": "https://www.polygon.com/calvin-and-hobbes-best-sledding-comics/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "33 Years Later, ’Calvin and Hobbes’s Greatest Quote on Reality Is an All-Time Classic",
+                "publisher": "Yahoo",
+                "url": "https://www.yahoo.com/entertainment/articles/33-years-later-calvin-hobbes-220016422.html",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "Sources 2, 3, and 4 corroborate the creative and imaginative nature of Calvin and Hobbes comics, particularly in their winter-themed strips. Source 2 highlights the strip's ability to balance humor and philosophical commentary, while Source 3 showcases the duo's sledding adventures. Source 4 features a classic quote from the series that encapsulates reality's power to thwart plans.",
+            "contradictions": []
+        }
+    }
+]
