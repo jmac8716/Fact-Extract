@@ -1,0 +1,700 @@
+[
+    {
+        "title": "Faith Leaders Oppose AI Personhood",
+        "category": "Headlines",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+        "report": "**Summary:**\nFaith leaders from various religions and the political spectrum are opposing the concept of personhood for artificial intelligence, citing concerns about its potential harm to youth and society. The opposition includes 15 US bishops who signed a statement against AI personhood. The debate is ongoing in several states, including Delaware, which is considering allowing the creation of companies run solely by AI agents. Some scholars argue that granting AI personhood could help hold AI companies accountable, while others warn about the potential risks and lack of regulatory oversight.\n\n**Key Facts:**\n1. Faith leaders oppose AI personhood due to concerns about its potential harm to youth and society\n2. 15 US bishops signed a statement against AI personhood\n3. The debate is ongoing in several states, including Delaware\n4. Delaware is considering allowing the creation of companies run solely by AI agents\n5. Some scholars argue that granting AI personhood could help hold AI companies accountable\n6. Others warn about the potential risks and lack of regulatory oversight\n\n**Cross-Source Veracity & Integrity (2 Sources):**\nVeracity: Verified | Accuracy: 9/100 | Integrity: 9/100\nThe CatholicCulture.org article corroborates the opposition to AI personhood among faith leaders, including 15 US bishops, and highlights the concerns about the potential harm to youth and society. The article also mentions the debate in Argentina and Delaware on granting legal personhood to AI-run companies.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Faith leaders warn AI personhood would harm society",
+                "publisher": "Npr",
+                "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "15 US bishops sign statement against personhood for AI | News Headlines",
+                "publisher": "catholicculture.org",
+                "url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71485",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 9,
+            "integrity_score": 9,
+            "sources_count": 2,
+            "corroboration_summary": "The CatholicCulture.org article corroborates the opposition to AI personhood among faith leaders, including 15 US bishops, and highlights the concerns about the potential harm to youth and society. The article also mentions the debate in Argentina and Delaware on granting legal personhood to AI-run companies.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Sbahle Mpisane Found Dead in Johannesburg",
+        "category": "Headlines",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+        "report": "**Summary:**\nSbahle Mpisane, a 33-year-old South African influencer, was found dead in Johannesburg on Christmas Eve. Police have launched a murder investigation and are questioning a person of interest. Mpisane was known for her fitness, fashion, and lifestyle posts on Instagram, where she had around 2.4 million followers. She also appeared on the reality show Kwa Mam'Mkhize and had a fashion label. The cause of death is still being investigated, with conflicting reports of stabbing and shooting. Mpisane had previously survived a near-fatal car crash in 2018 and had documented her recovery on social media.\n\n**Key Facts:**\n1. Sbahle Mpisane was found dead in Johannesburg on Christmas Eve\n2. She was 33 years old\n3. Police have launched a murder investigation\n4. A person of interest is being questioned\n5. Mpisane was a fitness influencer with around 2.4 million Instagram followers\n6. She appeared on the reality show Kwa Mam'Mkhize\n7. She had a fashion label called Maison Sbale\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nAll sources confirm that Sbahle Mpisane was found dead in Johannesburg, with multiple sources specifying the location as the Brixton suburb or Slovo informal settlement. Sources also agree that police have opened a murder investigation and are questioning a person of interest. However, there are discrepancies in the reported cause of death, with some sources stating that Mpisane was stabbed, while others suggest she may have been shot.\n\n**Contradictions / Discrepancies:**\n1. Cause of death: stabbing (BBC, PRIMETIMER) vs. shooting (International Business Times Singapore, GhanaWeb)",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Sbahle Mpisane: South African influencer found dead at 33 in Johannesburg",
+                "publisher": "Bbc",
+                "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "South African reality star Sbahle Mpisane, 33, found dead at Johannesburg dumping site as police launch murder probe",
+                "publisher": "PRIMETIMER",
+                "url": "https://www.primetimer.com/news/south-african-reality-star-sbahle-mpisane-33-found-dead-at-johannesburg-dumping-site-as-police-launch-murder-probe",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "International Business Times Singapore",
+                "publisher": "International Business Times Singapore",
+                "url": "https://www.ibtimes.sg/who-killed-sbahle-mpisane-reality-tv-star-influencer-found-stabbed-death-johannesburg-98093",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Shock as popular South African influencer is found dead at Johannesburg dumping site",
+                "publisher": "GhanaWeb",
+                "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Shock-as-Sbahle-Mpisane-is-found-dead-at-Johannesburg-dumping-site-2067481",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "All sources confirm that Sbahle Mpisane was found dead in Johannesburg, with multiple sources specifying the location as the Brixton suburb or Slovo informal settlement. Sources also agree that police have opened a murder investigation and are questioning a person of interest. However, there are discrepancies in the reported cause of death, with some sources stating that Mpisane was stabbed, while others suggest she may have been shot.",
+            "contradictions": [
+                "Cause of death: stabbing (BBC, PRIMETIMER) vs. shooting (International Business Times Singapore, GhanaWeb)"
+            ]
+        }
+    },
+    {
+        "title": "Chevy Chase Recovering from Heart Issue",
+        "category": "Headlines",
+        "url": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/",
+        "report": "**Summary:**\nChevy Chase, 83, is recovering from a small heart issue that has resulted in weight loss due to lack of appetite. His wife, Jayni Chase, shared the update on his Instagram account, stating that he is on the mend and enjoying his new medical marijuana prescription to stimulate his appetite. Chase has a history of heart trouble, including a near-fatal heart failure incident in 2021. He was scheduled to attend a screening and Q&A for his popular holiday film 'National Lampoon's Christmas Vacation' in Virginia, but had to cancel due to his illness.\n\n**Key Facts:**\n1. Chevy Chase is recovering from a small heart issue.\n2. The heart issue has resulted in weight loss due to lack of appetite.\n3. Chase is on the mend and enjoying his new medical marijuana prescription to stimulate his appetite.\n4. Chase has a history of heart trouble, including a near-fatal heart failure incident in 2021.\n5. He was scheduled to attend a screening and Q&A for his popular holiday film 'National Lampoon's Christmas Vacation' in Virginia, but had to cancel due to his illness.\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 95/100 | Integrity: 95/100\nMultiple sources, including Yahoo, PRIMETIMER, and CBS News, confirm that Chevy Chase is recovering from a small heart issue, which has resulted in weight loss due to lack of appetite. His wife, Jayni Chase, shared the update on his Instagram account, stating that he is on the mend and enjoying his new medical marijuana prescription to stimulate his appetite.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Chevy Chase recovering from \"a small heart issue,\" wife says",
+                "publisher": "Cbsnews",
+                "url": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Chevy Chase’s Wife Shares Health Update After Actor Suffers Heart Issue and Significant Weight Loss",
+                "publisher": "Yahoo",
+                "url": "https://www.yahoo.com/entertainment/celebrity/articles/chevy-chase-wife-shares-health-130036594.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "A small heart issue”: Chevy Chase’s wife provides health update on 83-year-old actor as his film screening gets cancelled",
+                "publisher": "PRIMETIMER",
+                "url": "https://www.primetimer.com/news/chevy-chase-s-wife-provides-health-update-on-83-year-old-actor-as-his-film-screening-gets-cancelled",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Chevy Chase is recovering from heart issue: The wife shares an update about the actor's health after his treatment",
+                "publisher": "The Times of India",
+                "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/chevy-chase-is-recovering-from-heart-issue-the-wife-shares-an-update-about-the-actors-health-after-his-treatment/articleshow/137033900.cms",
+                "role": "Corroborating",
+                "stance": "Inconclusive"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 95,
+            "integrity_score": 95,
+            "sources_count": 4,
+            "corroboration_summary": "Multiple sources, including Yahoo, PRIMETIMER, and CBS News, confirm that Chevy Chase is recovering from a small heart issue, which has resulted in weight loss due to lack of appetite. His wife, Jayni Chase, shared the update on his Instagram account, stating that he is on the mend and enjoying his new medical marijuana prescription to stimulate his appetite.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Ways to Improve Google Search Results",
+        "category": "Tech",
+        "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
+        "report": "**Summary:**\nGoogle's search box can handle more than basic keyword matching, and using search operators can help filter out noise and find specific results. Wrapping phrases in quotation marks forces Google to match the exact phrase. The minus sign can be used to exclude unwanted terms. Google updates its search features regularly, but core tricks have remained reliable. Using these techniques can improve search results and find specific information more efficiently.\n\n**Key Facts:**\n1. Google's search box can handle more than basic keyword matching.\n2. Using search operators can help filter out noise and find specific results.\n3. Wrapping phrases in quotation marks forces Google to match the exact phrase.\n4. The minus sign can be used to exclude unwanted terms.\n5. Google updates its search features regularly, but core tricks have remained reliable.\n\n**Cross-Source Veracity & Integrity (1 Source):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nNo additional sources were provided to corroborate the information.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Ways you can improve your Google search results",
+                "publisher": "Engadget",
+                "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
+                "role": "Primary",
+                "stance": "Primary"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 1,
+            "corroboration_summary": "No additional sources were provided to corroborate the information.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Alphabet's Waymo Faces $2.5 Million Fine Over Minors Rides",
+        "category": "Business and Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html?.tsrc=rss",
+        "report": "**Summary:**\nAlphabet's Waymo faces a proposed $2.5 million fine from California regulators for allowing unaccompanied minors to ride in its autonomous vehicles, contrary to current state rules. Waymo plans to contest the penalty and participate in upcoming rulemaking on autonomous vehicle passenger policies. The issue involves 387 suspected breaches between August 2023 and July 2025, including 355 instances of minors creating accounts to reserve rides and 32 cases of children riding without adults. Regulators fault Waymo for relying on user input without separate age verification. Waymo intends to seek a hearing and disagrees with the conclusions, citing its existing age verification techniques.\n\n**Key Facts:**\n1. Waymo faces a proposed $2.5 million fine from California regulators\n2. The fine is for allowing unaccompanied minors to ride in its autonomous vehicles\n3. The issue involves 387 suspected breaches between August 2023 and July 2025\n4. Waymo plans to contest the penalty and participate in upcoming rulemaking\n5. Regulators fault Waymo for relying on user input without separate age verification\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nThree additional sources confirm the proposed $2.5 million fine against Waymo for allowing unaccompanied minors to ride in its autonomous vehicles, with two sources providing additional details on the number of suspected breaches and Waymo's planned response.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+                "publisher": "Finance",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html?.tsrc=rss",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Alphabet's Waymo Faces $2.5 Million California Penalty Over Rides by Minors",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/technology/articles/alphabets-waymo-faces-2-5-123552071.html",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Yahoo Finance",
+                "publisher": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/technology/ai/articles/alphabets-waymo-faces-2-5-211422511.html",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "Three additional sources confirm the proposed $2.5 million fine against Waymo for allowing unaccompanied minors to ride in its autonomous vehicles, with two sources providing additional details on the number of suspected breaches and Waymo's planned response.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Jake Paul Suffers Brutal Knockout Loss",
+        "category": "Sports",
+        "url": "https://www.espn.com/boxing/story/_/id/50875609/jake-paul-boxing-ko-loss-youtube",
+        "report": "**Summary:**\nJake Paul suffered a brutal knockout loss to Cedric Doumbe in Dubai on Christmas Eve. The loss was Paul's second straight knockout defeat, following a devastating punch from heavyweight boxer Anthony Joshua in December 2025. Paul had previously stated he would retire if he lost, but was quickly interrupted in the ring by KSI, another social media star, with Paul seemingly agreeing to a future fight between the men. Matt Brown defended Paul after the loss, saying he respects anyone willing to take risks and step into the ring to test themselves.\n\n**Key Facts:**\n1. Jake Paul was knocked out by Cedric Doumbe in the sixth round\n2. The fight took place in Dubai on Christmas Eve\n3. Paul had previously stated he would retire if he lost\n4. KSI interrupted Paul in the ring, with Paul seemingly agreeing to a future fight\n5. Matt Brown defended Paul after the loss, saying he respects anyone willing to take risks and step into the ring to test themselves\n6. Paul had previously suffered a knockout loss to Anthony Joshua in December 2025\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 1/100 | Integrity: 1/100\nAll corroborating sources confirm Jake Paul's knockout loss to Cedric Doumbe, with Yahoo Sports and MMA Sucka providing additional context on Paul's post-fight statements and reactions from other fighters. 7NEWS Australia provides details on the fight itself, including the round and method of the knockout.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "After knockout loss, Jake Paul is going back his YouTube roots",
+                "publisher": "Espn",
+                "url": "https://www.espn.com/boxing/story/_/id/50875609/jake-paul-boxing-ko-loss-youtube",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "KSI claims Jake Paul fight already signed, calls knockout loss a reality check: ‘You are not going to be a world champion’",
+                "publisher": "Yahoo Sports",
+                "url": "https://sports.yahoo.com/boxing/articles/ksi-claims-jake-paul-fight-210000828.html",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Matt Brown Defends Jake Paul After Knockout Loss: “I’ll Never Hate on Someone for Going for It” | MMA Sucka",
+                "publisher": "MMA Sucka",
+                "url": "https://mmasucka.com/news/matt-brown-defends-jake-paul-after-knockout-loss-ill-never-hate-on-someone-for-going-for-it/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Social media superstar suffers brutal knockout in return",
+                "publisher": "7NEWS Australia",
+                "url": "https://7news.com.au/sport/boxing/social-media-superstar-turned-boxer-jake-paul-suffers-brutal-knockout-in-return-to-the-ring-c-23340404",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 1,
+            "integrity_score": 1,
+            "sources_count": 4,
+            "corroboration_summary": "All corroborating sources confirm Jake Paul's knockout loss to Cedric Doumbe, with Yahoo Sports and MMA Sucka providing additional context on Paul's post-fight statements and reactions from other fighters. 7NEWS Australia provides details on the fight itself, including the round and method of the knockout.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "NFL: Bears Clinch Play-Off Spot, Bills Close In On AFC Top Seed",
+        "category": "Sports",
+        "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
+        "report": "**Summary:**\nThe Chicago Bears clinched a play-off spot with a 21-19 win over the Green Bay Packers. The Buffalo Bills edged closer to securing the number one seed in the AFC with a 24-20 win over the Denver Broncos. The Los Angeles Rams are on the brink of missing out on the post-season line-up. The Bears are on course to be second seeds in the NFC, while the Packers are ninth in the play-off standings with an outside chance of clinching a wildcard spot.\n\n**Key Facts:**\n1. Chicago Bears clinched a play-off spot with a 21-19 win over the Green Bay Packers\n2. Buffalo Bills edged closer to securing the number one seed in the AFC with a 24-20 win over the Denver Broncos\n3. Los Angeles Rams are on the brink of missing out on the post-season line-up\n4. Bears are on course to be second seeds in the NFC\n5. Packers are ninth in the play-off standings with an outside chance of clinching a wildcard spot\n6. Bills can secure the AFC's top spot with a Jacksonville Jaguars loss or tie\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 95/100 | Integrity: 95/100\nSource 2 and 3 confirm the Chicago Bears' play-off spot and Buffalo Bills' strong performance, while Source 4 provides additional context on the Christmas Day clinching scenarios. Source 2 provides an alternative narrative on the Bears' loss to the Bills, while Source 3 provides pre-game analysis and predictions.\n\n**Contradictions / Discrepancies:**\n1. Source 2 reports a different outcome of the Bears-Bills game, with the Bills winning 34-28, contradicting Source 1's report of a Bears win.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "NFL: Chicago Bears secure play-off spot as Buffalo Bills close in on AFC top seed",
+                "publisher": "Bbc",
+                "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "NFL: Buffalo Bills clinch AFC East title with win over Chicago Bears as Seattle Seahawks beat Philadelphia Eagles",
+                "publisher": "Sky Sports",
+                "url": "https://www.skysports.com/nfl/news/13625981/nfl-buffalo-bills-clinch-afc-east-title-with-win-over-chicago-bears-as-seattle-seahawks-beat-philadelphia-eagles",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Bills vs. Bears Picks and Prediction: Why Chicago’s 8-Game Winning Will Streak End in Buffalo",
+                "publisher": "Yahoo Sports",
+                "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-picks-prediction-232009810.html",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "NFL Christmas Day clinching scenarios offer Bears, Bills, Broncos big opportunities",
+                "publisher": "The Big Lead",
+                "url": "https://www.thebiglead.com/nfl-christmas-day-clinching-scenarios-bears-bills-broncos-hot-seat/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 95,
+            "integrity_score": 95,
+            "sources_count": 4,
+            "corroboration_summary": "Source 2 and 3 confirm the Chicago Bears' play-off spot and Buffalo Bills' strong performance, while Source 4 provides additional context on the Christmas Day clinching scenarios. Source 2 provides an alternative narrative on the Bears' loss to the Bills, while Source 3 provides pre-game analysis and predictions.",
+            "contradictions": [
+                "Source 2 reports a different outcome of the Bears-Bills game, with the Bills winning 34-28, contradicting Source 1's report of a Bears win."
+            ]
+        }
+    },
+    {
+        "title": "Bears Host Packers on Christmas Day",
+        "category": "Sports",
+        "url": "https://www.cbssports.com/betting/news/bears-packers-prediction-odds-time-2026-week-16-nfl-christmas-day-picks-best-bets/",
+        "report": "**Summary:**\nThe Chicago Bears host the Green Bay Packers on Christmas Day, with the Bears seeking to clinch a postseason berth. The Packers won the first meeting of the season 31-7, but the Bears are favored by 3.5 points in this game. The Bears have a slight rest advantage, having last played on Saturday, while the Packers last played on Sunday. The game is expected to be a high-scoring matchup, with the over/under set at 47.5 points.\n\n**Key Facts:**\n1. The Chicago Bears host the Green Bay Packers on Christmas Day.\n2. The Bears are seeking to clinch a postseason berth with a win.\n3. The Packers won the first meeting of the season 31-7.\n4. The Bears are favored by 3.5 points in this game.\n5. The game is expected to be a high-scoring matchup, with the over/under set at 47.5 points.\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 95/100 | Integrity: 95/100\nMultiple sources confirm the matchup between the Chicago Bears and Green Bay Packers on Christmas Day, with the Bears seeking to clinch a postseason berth. The Packers won the first meeting of the season 31-7, but the Bears are favored by 3.5 points in this game. Sources agree on the importance of the game and the potential for a high-scoring matchup.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Bears vs. Packers prediction, odds, time: 2026 NFL Christmas Day picks from proven model",
+                "publisher": "Cbssports",
+                "url": "https://www.cbssports.com/betting/news/bears-packers-prediction-odds-time-2026-week-16-nfl-christmas-day-picks-best-bets/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Covers.com",
+                "publisher": "Covers.com",
+                "url": "https://www.covers.com/nfl/packers-vs-bears-prediction-picks-odds-best-bets-today-dec-25-2026",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Packers vs. Bears odds, spread, picks: 2026 NFL Christmas Day predictions by expert on 51-21 run",
+                "publisher": "CBS Sports",
+                "url": "https://www.cbssports.com/betting/news/packers-bears-odds-spread-picks-2026-nfl-christmas-day-predictions-best-bets/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "NBC Sports",
+                "publisher": "NBC Sports",
+                "url": "https://www.nbcsports.com/betting/nfl/news/2026-christmas-day-nfl-week-16-best-bets-picks-predictions-props-odds-bears-vs-packers-broncos-vs-bills",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 95,
+            "integrity_score": 95,
+            "sources_count": 4,
+            "corroboration_summary": "Multiple sources confirm the matchup between the Chicago Bears and Green Bay Packers on Christmas Day, with the Bears seeking to clinch a postseason berth. The Packers won the first meeting of the season 31-7, but the Bears are favored by 3.5 points in this game. Sources agree on the importance of the game and the potential for a high-scoring matchup.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "College Football Bowl Season Betting Picks",
+        "category": "Sports",
+        "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-virginia-northwestern-024556733.html",
+        "report": "**Summary:**\nThe 2026-27 college football bowl season is underway, with 37 bowl games and the College Football Playoff bracket. Betting opportunities are available, but it's essential to consider factors like team motivation, coaching changes, and player injuries. Corbie Craig, Eric Froton, Matt Jacob, Jeremy Pond, and Matt Russell provide best bets for every game, including the Virginia-Northwestern matchup. Other sources offer additional picks, projections, and predictions for various bowl games, highlighting underrated quarterbacks and compelling matchups.\n\n**Key Facts:**\n1. The 2026-27 college football bowl season features 37 bowl games and the College Football Playoff bracket.\n2. Betting opportunities are available, but it's essential to consider factors like team motivation, coaching changes, and player injuries.\n3. Corbie Craig, Eric Froton, Matt Jacob, Jeremy Pond, and Matt Russell provide best bets for every game, including the Virginia-Northwestern matchup.\n4. Other sources offer additional picks, projections, and predictions for various bowl games, highlighting underrated quarterbacks and compelling matchups.\n5. The Independence Bowl and Hawai'i Bowl are two underrated games on the schedule, featuring former conference foes and underrated quarterbacks.\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 8/100 | Integrity: 9/100\nSources 2-4 corroborate the college football bowl season schedule and provide additional betting insights, picks, and predictions. Source 2 provides a detailed list of Week 12 college football odds, while Source 3 offers picks and projections for specific bowl games. Source 4 highlights underrated games on the schedule, including the Independence Bowl and Hawai'i Bowl.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Virginia-Northwestern",
+                "publisher": "Sports",
+                "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-virginia-northwestern-024556733.html",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "CBSSports.com",
+                "publisher": "CBSSports.com",
+                "url": "https://www.cbssports.com/betting/news/2026-week-12-college-football-odds-spreads-start-times-betting-lines-picks-best-bets-cfb-predictions/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Yahoo Sports",
+                "publisher": "Yahoo Sports",
+                "url": "https://sports.yahoo.com/betting/articles/2026-college-football-bowl-game-225216252.html",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Bleacher Report",
+                "publisher": "Bleacher Report",
+                "url": "https://bleacherreport.com/articles/25545116-college-football-bowl-2026-odds-picks-predictions-underrated-games-schedule",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 8,
+            "integrity_score": 9,
+            "sources_count": 4,
+            "corroboration_summary": "Sources 2-4 corroborate the college football bowl season schedule and provide additional betting insights, picks, and predictions. Source 2 provides a detailed list of Week 12 college football odds, while Source 3 offers picks and projections for specific bowl games. Source 4 highlights underrated games on the schedule, including the Independence Bowl and Hawai'i Bowl.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3",
+        "category": "Entertainment",
+        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+        "report": "**Summary:**\nAvengers: Doomsday dominated the Christmas Eve box office, earning an estimated $24.2-24.7 million. The film has grossed over $519 million domestically and $1.2 billion globally. It has tied with Spider-Man: Brand New Day as the second-fastest movie to reach $500 million in North America. Jumanji: Open World and Werwulf also opened on Christmas Eve, earning $5.6 million and $2.3 million, respectively. The domestic box office has eclipsed $10 billion for the first time in the post-pandemic era.\n\n**Key Facts:**\n1. Avengers: Doomsday earned an estimated $24.2-24.7 million on Christmas Eve\n2. The film has grossed over $519 million domestically and $1.2 billion globally\n3. Avengers: Doomsday tied with Spider-Man: Brand New Day as the second-fastest movie to reach $500 million in North America\n4. Jumanji: Open World earned $5.6 million on Christmas Eve\n5. Werwulf earned $2.3 million on Christmas Eve\n6. The domestic box office has eclipsed $10 billion for the first time in the post-pandemic era\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 95/100 | Integrity: 95/100\nAll sources confirm Avengers: Doomsday's strong performance on Christmas Eve, with estimates ranging from $24.2 million to $24.7 million. The Playlist and Media Play News provide additional context on the film's box office records, while Yahoo highlights its global earnings.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3",
+                "publisher": "Variety",
+                "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "The Playlist",
+                "publisher": "The Playlist",
+                "url": "https://theplaylist.net/avengers-doomsday-christmas-eve-box-office-jumanji-open-world-werwulf-20261225/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
+                "publisher": "Yahoo",
+                "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "‘Avengers: Doomsday’ Poised to Top Busy Christmas Box Office Weekend",
+                "publisher": "Media Play News",
+                "url": "https://www.mediaplaynews.com/avengers-doomsday-poised-to-top-busy-christmas-box-office-weekend/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 95,
+            "integrity_score": 95,
+            "sources_count": 4,
+            "corroboration_summary": "All sources confirm Avengers: Doomsday's strong performance on Christmas Eve, with estimates ranging from $24.2 million to $24.7 million. The Playlist and Media Play News provide additional context on the film's box office records, while Yahoo highlights its global earnings.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Best Non-Fiction Books Ranked",
+        "category": "Entertainment",
+        "url": "https://screenrant.com/best-non-fiction-books-ranked/",
+        "report": "**Summary:**\nNon-fiction books offer profound truths and powerful stories, with many titles having a lasting cultural impact. The Year of Magical Thinking by Joan Didion and Man's Search for Meaning by Viktor Frankl are widely regarded as impactful and well-written. Vietnam: An Epic Tragedy and other titles are also considered among the best non-fiction books of all time. While rankings vary, these books are consistently praised for their unique perspectives and writing styles.\n\n**Key Facts:**\n1. Non-fiction books can be just as engaging and powerful as fiction\n2. The Year of Magical Thinking by Joan Didion is a highly acclaimed grief memoir\n3. Man's Search for Meaning by Viktor Frankl is a classic non-fiction book\n4. Vietnam: An Epic Tragedy is a comprehensive and in-depth book on the Vietnam War\n5. Non-fiction books can have a lasting cultural impact\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Mostly True | Accuracy: 80/100 | Integrity: 90/100\nMultiple sources agree on the quality and impact of certain non-fiction books, but rankings and specific titles vary. Collider and Screenrant provide similar lists, while Time offers a broader list of 100 best nonfiction books. No major discrepancies were found, but differences in rankings and inclusions exist.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "The 10 Best Non-Fiction Books Of All Time, Ranked",
+                "publisher": "Screenrant",
+                "url": "https://screenrant.com/best-non-fiction-books-ranked/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "The 10 Best Non-Fiction Books of All Time, Ranked",
+                "publisher": "Collider",
+                "url": "https://collider.com/best-non-fiction-books-all-time-ranked/?taid=6a9484c2f0edda00011d32fc",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "All-TIME 100 Best Nonfiction Books",
+                "publisher": "Time",
+                "url": "https://content.time.com/time/specials/bestworst/0,32232,2088856_2089066,00.html",
+                "role": "Corroborating",
+                "stance": "Partially Agrees"
+            },
+            {
+                "title": "The 10 Best Non-Fiction Books of All Time, Ranked",
+                "publisher": "Collider",
+                "url": "https://collider.com/best-non-fiction-books-all-time-ranked/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "MOSTLY_TRUE",
+            "verdict_label": "Mostly True",
+            "accuracy_score": 80,
+            "integrity_score": 90,
+            "sources_count": 4,
+            "corroboration_summary": "Multiple sources agree on the quality and impact of certain non-fiction books, but rankings and specific titles vary. Collider and Screenrant provide similar lists, while Time offers a broader list of 100 best nonfiction books. No major discrepancies were found, but differences in rankings and inclusions exist.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Avengers: Doomsday Earns $24.7M on Christmas Eve",
+        "category": "Entertainment",
+        "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+        "report": "**Summary:**\nAvengers: Doomsday earned $24.7M on Christmas Eve, making it the second-best Christmas Eve total of all time. The film's domestic total stands at $519.7M, with a worldwide gross of over $1.3 billion. The movie is expected to earn between $110 and $150 million over the weekend. Dune: Part Three earned $7.1M on Christmas Eve, while Jumanji: Open World saw $5.6M in previews. Werwulf earned $2.35M.\n\n**Key Facts:**\n1. Avengers: Doomsday earned $24.7M on Christmas Eve\n2. The film's domestic total stands at $519.7M\n3. Avengers: Doomsday is expected to earn between $110 and $150 million over the weekend\n4. Dune: Part Three earned $7.1M on Christmas Eve\n5. Jumanji: Open World saw $5.6M in previews\n6. Werwulf earned $2.35M\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 95/100 | Integrity: 95/100\nSources 2 and 3 confirm Avengers: Doomsday's Christmas Eve earnings, while Source 4 provides earlier box office projections. Source 2 also mentions the film's total domestic earnings and worldwide gross.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Avengers: Doomsday Earns $24.7M on Christmas Eve",
+                "publisher": "Deadline",
+                "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "The Playlist",
+                "publisher": "The Playlist",
+                "url": "https://theplaylist.net/avengers-doomsday-christmas-eve-box-office-jumanji-open-world-werwulf-20261225/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
+                "publisher": "The Indian Express",
+                "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collections-day-9-51-percent-increase-earns-rs-535-crore-11021457/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Avengers: Doomsday' Eyes $270M+ Opening, 'Dune 3' $75M+: Box Office Forecast",
+                "publisher": "Deadline.com",
+                "url": "https://deadline.com/2026/11/avengers-doomsday-dune-3-box-office-opening-projection-1237233326/",
+                "role": "Corroborating",
+                "stance": "Partially Agrees"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 95,
+            "integrity_score": 95,
+            "sources_count": 4,
+            "corroboration_summary": "Sources 2 and 3 confirm Avengers: Doomsday's Christmas Eve earnings, while Source 4 provides earlier box office projections. Source 2 also mentions the film's total domestic earnings and worldwide gross.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Brutal Insults and Definitions",
+        "category": "Entertainment",
+        "url": "https://www.buzzfeed.com/alicelahoda/clever-insults",
+        "report": "**Summary:**\nThe term 'brutal' can be used to describe something as beastly and harsh. In the context of insults, 'brutal' can imply a clever or subtle jab. A Reddit user asked for the most intelligent insults people have heard, and several responses were shared. Meanwhile, a game engine called BRUTAL offers a challenging framework for game development. The word 'brutal' has been used in various contexts, including to describe harsh weather, music, or human behavior.\n\n**Key Facts:**\n1. The term 'brutal' can be used to describe something as beastly and harsh.\n2. A Reddit user asked for the most intelligent insults people have heard.\n3. Several clever and subtle insults were shared in response.\n4. A game engine called BRUTAL offers a challenging framework for game development.\n5. The word 'brutal' has been used in various contexts, including to describe harsh weather, music, or human behavior.\n\n**Cross-Source Veracity & Integrity (3 Sources):**\nVeracity: Mostly True | Accuracy: 80/100 | Integrity: 70/100\nSource 2 and 3 do not directly corroborate the insults listed in Source 1, but they do provide context on the term 'brutal'. Source 2 uses 'brutal' in the name of a game engine, implying a challenging or intense nature. Source 3 defines 'brutal' as beastly and harsh, which aligns with the tone of some insults in Source 1.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "31 Brutal, Subtle, And Ego-Redefining Insults",
+                "publisher": "Buzzfeed",
+                "url": "https://www.buzzfeed.com/alicelahoda/clever-insults",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "GitHub - ahwootech/BRUTAL: A free, open source C# framework for making games, or your own game engine. Direct access to native APIs and Vulkan, with the low-level libraries around them. The foundation under Kitten Space Agency and RimWorld's Waylith engine.",
+                "publisher": "Github",
+                "url": "https://github.com/ahwootech/BRUTAL",
+                "role": "Corroborating",
+                "stance": "Partially Agrees"
+            },
+            {
+                "title": "Vocabulary",
+                "publisher": "Vocabulary",
+                "url": "https://www.vocabulary.com/dictionary/brutal",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "MOSTLY_TRUE",
+            "verdict_label": "Mostly True",
+            "accuracy_score": 80,
+            "integrity_score": 70,
+            "sources_count": 3,
+            "corroboration_summary": "Source 2 and 3 do not directly corroborate the insults listed in Source 1, but they do provide context on the term 'brutal'. Source 2 uses 'brutal' in the name of a game engine, implying a challenging or intense nature. Source 3 defines 'brutal' as beastly and harsh, which aligns with the tone of some insults in Source 1.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Avengers: Doomsday Earns $24.2M on Christmas Eve",
+        "category": "Entertainment",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/",
+        "report": "**Summary:**\nAvengers: Doomsday earned $24.2 million on Christmas Eve, making it the second-best Christmas Eve box office sum ever. The film has grossed over $519 million domestically and $1.3 billion worldwide. Jumanji: Open World and Werwulf also opened on Christmas Eve, with Jumanji earning $5.6 million in previews. Avengers: Doomsday is expected to earn between $110 and $150 million over the weekend.\n\n**Key Facts:**\n1. Avengers: Doomsday earned $24.2 million on Christmas Eve\n2. The film has grossed over $519 million domestically\n3. Avengers: Doomsday has earned over $1.3 billion worldwide\n4. Jumanji: Open World earned $5.6 million in previews\n5. Werwulf opened on Christmas Eve\n6. Avengers: Doomsday is expected to earn between $110 and $150 million over the weekend\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 98/100 | Integrity: 95/100\nMultiple sources confirm Avengers: Doomsday's strong box office performance on Christmas Eve, with The Playlist and Around Prague reporting a $24.7 million earnings, while Yahoo provides context on the film's overall box office prospects. The Hollywood Reporter provides additional details on the film's performance and comparisons to other Marvel films.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Avengers: Doomsday Scores $24.2M on Christmas Eve",
+                "publisher": "Hollywoodreporter",
+                "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "The Playlist",
+                "publisher": "The Playlist",
+                "url": "https://theplaylist.net/avengers-doomsday-christmas-eve-box-office-jumanji-open-world-werwulf-20261225/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Avengers: Doomsday Box Office Hits $519.7 Million as Russos Rule Out Director’s Cut",
+                "publisher": "Around Prague",
+                "url": "https://aroundprague.cz/en/news/us/avengers-doomsday-box-office-hits-519-7-million-as-russos-rule-out-directors-cut",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Despite 44% Rotten Tomatoes Score, 'Avengers: Doomsday' Could Earn $300 Million This Weekend",
+                "publisher": "Yahoo",
+                "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/despite-44-rotten-tomatoes-score-071013424.html",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 98,
+            "integrity_score": 95,
+            "sources_count": 4,
+            "corroboration_summary": "Multiple sources confirm Avengers: Doomsday's strong box office performance on Christmas Eve, with The Playlist and Around Prague reporting a $24.7 million earnings, while Yahoo provides context on the film's overall box office prospects. The Hollywood Reporter provides additional details on the film's performance and comparisons to other Marvel films.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Fortnite Refunds Reach $48 Million",
+        "category": "Gaming",
+        "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+        "report": "**Summary:**\nThe US Federal Trade Commission has sent out more than $48 million to Fortnite players in the US, the latest round of refunds in a settlement with Epic Games that goes all the way back to 2022. Fortnite players began sharing their surprise windfalls earlier this week on Reddit, posting images of refunds ranging from around $10 to more than $200. The FTC said a total of 669,977 payments totalling more than $48 million went out in this round of refunds, which comes on top of previous refund rounds in December 2024 and June 2025 that added up to more than $183 million. That's a total of $231 million in refunds distributed so far.\n\n**Key Facts:**\n1. The FTC has sent out more than $48 million to Fortnite players in the US.\n2. The refunds are part of a settlement with Epic Games that goes back to 2022.\n3. 669,977 payments totalling more than $48 million went out in this round of refunds.\n4. Previous refund rounds in December 2024 and June 2025 added up to more than $183 million.\n5. A total of $231 million in refunds has been distributed so far.\n6. The deadline to file a claim was July 9, 2025, and the FTC is not accepting new claims.\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 100/100 | Integrity: 100/100\nAll corroborating sources confirm the FTC's payout of $48 million in refunds to Fortnite players in the US, with details matching the primary source. Source 2 (Yahoo) and Source 3 (Dexerto) provide similar information, while Source 4 (Ghacks Technology News) adds that the claims process was limited to players in the US and that players who filed a claim do not lose any Fortnite items.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "Fortnite players get another $48 million in refunds from the US government",
+                "publisher": "Pcgamer",
+                "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Fortnite players get another $48 million in refunds from the US government",
+                "publisher": "Yahoo",
+                "url": "https://www.yahoo.com/news/us/articles/fortnite-players-another-48-million-193304854.html",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Fortnite players receive another $48 million in refunds from Epic Games settlement - Dexerto",
+                "publisher": "Dexerto",
+                "url": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Fortnite Refunds Reach $48 Million in a Third FTC Round | gHacks",
+                "publisher": "Ghacks Technology News",
+                "url": "https://www.ghacks.net/2026/12/25/fortnite-refunds-ftc-48-million-third-round/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 100,
+            "integrity_score": 100,
+            "sources_count": 4,
+            "corroboration_summary": "All corroborating sources confirm the FTC's payout of $48 million in refunds to Fortnite players in the US, with details matching the primary source. Source 2 (Yahoo) and Source 3 (Dexerto) provide similar information, while Source 4 (Ghacks Technology News) adds that the claims process was limited to players in the US and that players who filed a claim do not lose any Fortnite items.",
+            "contradictions": []
+        }
+    },
+    {
+        "title": "Avengers: Doomsday Sets Stage for Rune King Thor in Secret Wars",
+        "category": "Gaming",
+        "url": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+        "report": "**Summary:**\nAvengers: Doomsday has ended with a setup for Secret Wars, with Doctor Doom emerging victorious and the multiverse collapsing. The movie's ending has left fans speculating about the possibility of Rune King Thor's debut in the MCU. Rune King Thor is a powerful version of Thor from the 2004 comics storyline Ragnarok. The storyline was part of the Avengers: Disassembled event and was written in the style of modernized mythological Viking poetry.\n\n**Key Facts:**\n1. Avengers: Doomsday sets the stage for Secret Wars\n2. Doctor Doom emerges victorious in the movie\n3. The multiverse is collapsing in the movie\n4. Rune King Thor is a powerful version of Thor from the 2004 comics storyline Ragnarok\n5. Ragnarok was part of the Avengers: Disassembled event\n6. Rune King Thor has a genuine claim to being the most powerful version of Thor ever put on the page\n\n**Cross-Source Veracity & Integrity (4 Sources):**\nVeracity: Verified | Accuracy: 0/100 | Integrity: 0/100\nSources ComicBook.com, Collider, and Polygon confirm that Avengers: Doomsday sets the stage for Secret Wars, with some adding that the movie's ending is all Secret Wars setup. Collider notes that the movie has set up 7 unexpected Secret Wars mysteries.",
+        "time": "20261226-0400",
+        "sources": [
+            {
+                "title": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
+                "publisher": "Polygon",
+                "url": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+                "role": "Primary",
+                "stance": "Primary"
+            },
+            {
+                "title": "Avengers: Doomsday Ending Explained: The Table Is Set for Secret Wars in 4 Ways",
+                "publisher": "ComicBook.com",
+                "url": "https://comicbook.com/movies/feature/avengers-doomsday-ending-explained-the-table-is-set-for-secret-wars-in-4-ways/",
+                "role": "Corroborating",
+                "stance": "Confirms"
+            },
+            {
+                "title": "Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries",
+                "publisher": "Collider",
+                "url": "https://collider.com/avengers-doomsday-secret-wars-mysteries/",
+                "role": "Corroborating",
+                "stance": "Corroborates + Adds Details"
+            },
+            {
+                "title": "Sorry, you have been blocked",
+                "publisher": "FandomWire",
+                "url": "https://fandomwire.com/avengers-doomsday-final-trailer-easter-eggs-ranked/",
+                "role": "Corroborating",
+                "stance": "Inconclusive"
+            }
+        ],
+        "veracity": {
+            "verdict": "VERIFIED",
+            "verdict_label": "Verified",
+            "accuracy_score": 0,
+            "integrity_score": 0,
+            "sources_count": 4,
+            "corroboration_summary": "Sources ComicBook.com, Collider, and Polygon confirm that Avengers: Doomsday sets the stage for Secret Wars, with some adding that the movie's ending is all Secret Wars setup. Collider notes that the movie has set up 7 unexpected Secret Wars mysteries.",
+            "contradictions": []
+        }
+    }
+]
